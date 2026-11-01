@@ -68,7 +68,7 @@ const Projects = () => {
         <div className="mt-12">
           <a
             className="inline-flex items-center font-medium leading-tight text-slate-lightest group/link text-base border-b border-transparent hover:border-teal hover:text-teal transition-all"
-            href="/resume.pdf"
+            href={portfolioData.resume || "/resume.pdf"}
             target="_blank"
             rel="noopener noreferrer"
             aria-label="View Full Resume"

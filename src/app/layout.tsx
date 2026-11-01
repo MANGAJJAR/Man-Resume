@@ -9,8 +9,8 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  title: 'Man Gajjar',
-  description: 'Man Gajjar is an ML Engineer who builds intelligent, scalable machine learning solutions powered by data.',
+  title: 'Man Gajjar - AI/ML Engineer (Fresher) | RAG, Computer Vision, Deep Learning',
+  description: 'Man Gajjar - AI/ML Engineer (Fresher) | RAG, Computer Vision, Deep Learning',
 }
 
 export default function RootLayout({

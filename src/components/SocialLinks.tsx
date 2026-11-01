@@ -1,12 +1,10 @@
 import React from 'react';
-import { FiGithub, FiLinkedin, FiTwitter, FiInstagram, FiMail } from 'react-icons/fi';
+import { FiGithub, FiLinkedin, FiMail } from 'react-icons/fi';
 import { portfolioData } from '@/data';
 
 const iconMap: { [key: string]: any } = {
   github: FiGithub,
   linkedin: FiLinkedin,
-  twitter: FiTwitter,
-  instagram: FiInstagram,
   email: FiMail,
 };
 

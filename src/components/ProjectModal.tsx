@@ -1,12 +1,12 @@
 import React, { useEffect } from 'react';
-import { FiX, FiCode, FiExternalLink } from 'react-icons/fi';
+import { FiX, FiCode } from 'react-icons/fi';
 
 interface Project {
   name: string;
   description: string;
   features?: string[];
   tech: string[];
-  link: string;
+  link?: string;
   source?: string;
   image?: string;
 }
@@ -94,47 +94,24 @@ const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) => {
 
               {/* Action Buttons */}
               <div className="mt-auto pt-6 flex flex-wrap gap-4">
-                {project.source && (
-                  project.source === 'coming_soon' ? (
-                    <button
-                      disabled
-                      className="flex-1 inline-flex justify-center items-center gap-2 bg-navy-light/50 text-slate/50 px-6 py-3 rounded-full text-sm font-semibold border border-navy-light cursor-not-allowed"
-                    >
-                      <FiCode size={16} />
-                      Source (Soon)
-                    </button>
-                  ) : (
-                    <a
-                      href={project.source}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="flex-1 inline-flex justify-center items-center gap-2 bg-teal text-navy px-6 py-3 rounded-full text-sm font-semibold hover:bg-teal/90 transition-colors"
-                    >
-                      <FiCode size={16} />
-                      Source
-                    </a>
-                  )
-                )}
-                {project.link && (
-                  project.link === 'coming_soon' ? (
-                    <button
-                      disabled
-                      className="flex-1 inline-flex justify-center items-center gap-2 bg-navy-light/50 text-slate/50 px-6 py-3 rounded-full text-sm font-semibold border border-navy-light cursor-not-allowed"
-                    >
-                      <FiExternalLink size={16} />
-                      Live (Soon)
-                    </button>
-                  ) : (
-                    <a
-                      href={project.link}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="flex-1 inline-flex justify-center items-center gap-2 bg-navy-lightest text-slate-lightest px-6 py-3 rounded-full text-sm font-semibold hover:text-teal transition-colors border border-navy-lightest hover:border-teal"
-                    >
-                      <FiExternalLink size={16} />
-                      Live
-                    </a>
-                  )
+                {project.source && project.source !== 'coming_soon' ? (
+                  <a
+                    href={project.source}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="flex-1 inline-flex justify-center items-center gap-2 bg-teal text-navy px-6 py-3 rounded-full text-sm font-semibold hover:bg-teal/90 transition-colors"
+                  >
+                    <FiCode size={16} />
+                    Code
+                  </a>
+                ) : (
+                  <button
+                    disabled
+                    className="flex-1 inline-flex justify-center items-center gap-2 bg-navy-light/50 text-slate/50 px-6 py-3 rounded-full text-sm font-semibold border border-navy-light cursor-not-allowed"
+                  >
+                    <FiCode size={16} />
+                    Source (Soon)
+                  </button>
                 )}
               </div>
             </div>

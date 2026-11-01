@@ -4,8 +4,11 @@ import React, { useEffect, useState } from 'react';
 
 const navItems = [
   { name: 'About', href: '#about', id: 'about' },
+  { name: 'Experience', href: '#experience', id: 'experience' },
   { name: 'Projects', href: '#projects', id: 'projects' },
-  { name: 'Connect', href: '#contact', id: 'contact' },
+  { name: 'Skills', href: '#skills', id: 'skills' },
+  { name: 'Education', href: '#education', id: 'education' },
+  { name: 'Contact', href: '#contact', id: 'contact' },
 ];
 
 const Navigation = () => {
@@ -13,7 +16,7 @@ const Navigation = () => {
 
   useEffect(() => {
     const handleScroll = () => {
-      const sections = ['about', 'projects', 'contact'];
+      const sections = ['about', 'experience', 'projects', 'skills', 'education', 'contact'];
       const scrollPosition = window.scrollY + 200;
 
       for (const section of sections) {
